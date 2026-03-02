@@ -1,0 +1,84 @@
+.suggestion-element-container {
+display: flex;
+flex-direction: column;
+gap: 0.2rem;
+border-radius: 0.3rem;
+}
+
+.suggestion-element-upper {
+display: flex;
+justify-content: start;
+align-items: flex-end;
+gap: 0.2rem;
+height: 3rem;
+width: 100%;
+border-radius: inherit;
+}
+
+.suggestion-element-image {
+aspect-ratio: 1/1;
+height: inherit;
+border-radius: inherit;
+}
+
+.suggestion-element-title {
+color: var(--main-color);
+color: white;
+padding: 0.3rem;
+text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.486);
+text-decoration: underline;
+width: 80%;
+background-color: var(--bg-color-second);
+border-radius: inherit;
+height: 100%;
+display: flex;
+justify-content: center;
+align-items: center;
+font-size: 0.8rem;
+}
+
+
+.suggestion-element-lower {
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+font-size: 0.7rem;
+color: gray;
+box-shadow: 0px 0px 3px rgba(0, 0, 0, 0.404);
+background-color: var(--bg-color-second);
+width: 100%;
+padding: 0.3rem;
+border-radius: inherit;
+gap: 0.3rem;
+}
+.suggestion-element-lower > p {
+width: 100%;
+padding: 0.3rem;
+text-align: start;
+border-radius: inherit;
+}
+
+.suggestion-element-genres {
+display: flex;
+width: 100%;
+gap:0.3rem;
+}
+
+.suggestion-element-genre {
+padding: 0.2rem;
+border-radius: 0.3rem;
+background-color: red;
+color: white;
+}
+
+.suggestion-button-swap {
+height: 100%;
+aspect-ratio: 1/1;
+text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.356);
+font-size: 1.5rem;
+color: rgb(255, 255, 255);
+background-color: var(--bg-color-second);
+border-radius: inherit;
+width: 4rem;
+}

@@ -1,0 +1,13 @@
+.active-session {
+    padding: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.active-session-submit {
+    padding: 0.3rem;
+    border-radius: 0.3rem;
+    background-color: var(--bg-color-second);
+    color: var(--main-color);
+}

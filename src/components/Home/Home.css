@@ -1,0 +1,71 @@
+.home {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 0.5rem 1rem;
+}
+
+.home > * {
+    margin: 1rem;
+}
+
+.home-logo {
+    background-color:oklch(82.91% 0.16533 90.416);
+    height: 4rem;
+    width: 100%;
+    margin: 0.5rem;
+    border-radius: 0.3rem;
+    box-shadow: 8px 8px 1px black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.home-logo > h3 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.home-description {
+    color: white;
+    font-size: 0.9rem;
+}
+
+.home-buttons {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+}
+
+.home-create-session,
+.home-join-session {
+    background-color:oklch(82.91% 0.16533 90.416);
+    height: 4rem;
+    margin: 0.5rem;
+    border-radius: 0.3rem;
+    box-shadow: 8px 8px 1px black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0.5rem 1rem;
+    font-weight: bold;
+    color: rgb(27, 27, 27);
+    width: 100%;
+}
+
+.home-create-session:active,
+.home-join-session:active {
+    opacity: 0.8;
+}
+
+input {
+    background-color: rgb(41, 41, 41);
+    width: 95%;
+    padding: 0.3rem;
+    border-radius: 0.1rem;
+    color: white;
+}

@@ -1,0 +1,39 @@
+.select-movie {
+    width: 100%;
+    display: grid;
+    grid-template-rows: 0.5fr 8fr 1fr;
+    flex-direction: column;
+    gap: 0.3rem;
+    overflow: hidden;
+    overflow-y: hidden;
+    height: 100%;
+    padding: 0.1rem;
+}
+
+.select-movie-form {
+    display: flex;
+    gap: 0.3rem;
+}
+
+.select-movie-input {
+    box-shadow: 0px 0px 3px rgba(0, 0, 0, 0.466);
+    border-radius: 0.3rem;
+    border: 1px solid black;
+    outline: none;
+    font-size: 0.8rem;
+    background-color: var(--bg-color-second);
+}
+
+.select-movie-button {
+    background-color: var(--bg-color-second);
+    padding: 0.5rem;
+    box-shadow: 0px 0px 3px rgba(0, 0, 0, 0.466);
+    border-radius: 0.3rem;
+    color: var(--main-color);
+}
+
+.select-movie-list {
+    overflow-y: scroll;
+    scrollbar-width: 0;
+    height: 100%;
+}

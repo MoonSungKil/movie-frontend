@@ -1,0 +1,16 @@
+.logo {
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+    font-size: 2.5rem;
+    font-weight: bold;
+    text-shadow: 3px 3px 3px black;
+}
+
+.logo span {
+    color: var(--main-color);
+    font-size: 3rem;
+}

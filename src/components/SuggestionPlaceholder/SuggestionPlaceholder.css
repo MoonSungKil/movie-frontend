@@ -1,0 +1,32 @@
+.suggestion-placeholder-container {
+    padding: 0.3rem;
+    display: flex;
+    gap: 0.3rem;
+    border: 2px dashed rgb(0, 0, 0);
+    height: 3.5rem;
+    width: 100%;
+    border-radius: 0.5rem;
+}
+
+.suggestion-placeholder-paragraph {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.3rem;
+    color: var(--main-color);
+    background-color: rgb(12,12,12);
+    border-radius: inherit;
+}
+
+
+.suggestion-placeholder-button {
+    height: 100%;
+    width: 100%;
+    text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.356);
+    font-size: 1.3rem;
+    background-color: rgb(12, 12, 12);
+    font-size: 1.5rem;
+    border-radius: inherit;
+    color: var(--main-color)
+}
